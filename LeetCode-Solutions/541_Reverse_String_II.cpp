@@ -27,4 +27,4 @@ public:
 };
 
 // Accepted
-// 112dd
+// 0
