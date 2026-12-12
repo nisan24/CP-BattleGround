@@ -23,4 +23,4 @@ public:
 };
 
 // Accepted
-// abdgde45e
+// dd
