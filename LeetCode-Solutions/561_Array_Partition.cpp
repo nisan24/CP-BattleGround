@@ -23,4 +23,4 @@ public:
 };
 
 // Accepted
-// ddgdz2x
+// ddgdz2x2
